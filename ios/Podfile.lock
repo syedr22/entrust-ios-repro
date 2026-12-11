@@ -1,0 +1,45 @@
+PODS:
+  - entrust_idvsdk_flutter (0.0.1):
+    - Flutter
+  - entrust_idvsdk_flutter_analytics_events_face (0.0.1):
+    - entrust_idvsdk_flutter
+    - Flutter
+  - entrust_idvsdk_flutter_device_security (0.0.1):
+    - entrust_idvsdk_flutter
+    - Flutter
+  - entrust_idvsdk_flutter_face_motion (0.0.1):
+    - entrust_idvsdk_flutter
+    - entrust_idvsdk_flutter_analytics_events_face
+    - entrust_idvsdk_flutter_device_security
+    - Flutter
+  - Flutter (1.0.0)
+
+DEPENDENCIES:
+  - entrust_idvsdk_flutter (from `.symlinks/plugins/entrust_idvsdk_flutter/ios`)
+  - entrust_idvsdk_flutter_analytics_events_face (from `.symlinks/plugins/entrust_idvsdk_flutter_analytics_events_face/ios`)
+  - entrust_idvsdk_flutter_device_security (from `.symlinks/plugins/entrust_idvsdk_flutter_device_security/ios`)
+  - entrust_idvsdk_flutter_face_motion (from `.symlinks/plugins/entrust_idvsdk_flutter_face_motion/ios`)
+  - Flutter (from `Flutter`)
+
+EXTERNAL SOURCES:
+  entrust_idvsdk_flutter:
+    :path: ".symlinks/plugins/entrust_idvsdk_flutter/ios"
+  entrust_idvsdk_flutter_analytics_events_face:
+    :path: ".symlinks/plugins/entrust_idvsdk_flutter_analytics_events_face/ios"
+  entrust_idvsdk_flutter_device_security:
+    :path: ".symlinks/plugins/entrust_idvsdk_flutter_device_security/ios"
+  entrust_idvsdk_flutter_face_motion:
+    :path: ".symlinks/plugins/entrust_idvsdk_flutter_face_motion/ios"
+  Flutter:
+    :path: Flutter
+
+SPEC CHECKSUMS:
+  entrust_idvsdk_flutter: a632607e48a48a553bdc92152d3c95d77b1f7842
+  entrust_idvsdk_flutter_analytics_events_face: 5ce71a8f6f49330771a5e6334771056be2b20eeb
+  entrust_idvsdk_flutter_device_security: 2a1c16acfb11fd498cdfd7703aeaa2205baba517
+  entrust_idvsdk_flutter_face_motion: 17677727808b24bdcac67f4997022b7066f1fe9b
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+
+PODFILE CHECKSUM: 6719a65a1adb4b533a3ed40284c367a31b121c7e
+
+COCOAPODS: 1.17.0
